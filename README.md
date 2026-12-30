@@ -8,36 +8,38 @@ Simulación web de **transporte e industria** ambientada en el Cono Sur, inspira
 
 1. Abrí el sitio (GitHub Pages o local).
 2. **Nueva compañía** — nombre y librea (Oeste, Central, Sud, Del Plata).
-3. Tutorial: **Buenos Aires → Rosario** — estación, vía, La Porteña, flete.
-4. Controles: arrastrar mapa · rueda zoom · WASD · herramientas abajo.
+3. Tutorial: **Buenos Aires → Rosario**.
+   - Herramienta **Estación** → tocá Buenos Aires.
+   - Fundá estación en Rosario.
+   - Herramienta **Vía** → uní las dos estaciones.
+   - **Flota** → comprá **La Porteña** y asignala.
+   - Esperá el flete y cobrá.
+4. Arrastrá el mapa, rueda = zoom, WASD = pan, Espacio = pausa.
 
-## Arquitectura
+## Stack
 
-| Capa | Archivo | Rol |
-|------|---------|-----|
-| Catálogo | `js/catalog.js` | Ciudades, vehículos, cargos, eras |
-| Geo | `js/geo.js` | Proyección Cono Sur, distancias |
-| **Simulación** | `js/world.js` | Motor puro (sin gráficos) |
-| Render | `js/render.js` | Canvas 2D |
-| UI / loop | `js/main.js` | Menú, HUD, tutorial, input |
+- Vanilla JS (ES modules)
+- Canvas 2D
+- PWA (manifest)
+- localStorage para partidas
 
-- Progreso en `localStorage` (continuar partida).
-- PWA: `manifest.webmanifest`.
-- Sin framework, módulos ES nativos.
+Sin frameworks pesados. Modular: `catalog.js` (ciudades, vehículos, cargos), `geo.js`, `world.js` (simulación), `render.js`, `main.js`.
 
 ## Desarrollo local
 
 ```bash
-cd argentina-tycoon
-python3 -m http.server 8080
-# → http://127.0.0.1:8080
+npx serve .
+# o python -m http.server 8080
 ```
 
-## Visión
+Abrí `http://localhost:8080`.
 
-Desarrollar el proceso **industrial, económico, social, cultural, tecnológico y urbanístico** de la Argentina a través de redes de transporte (ferrocarril, carretera, puertos), desde 1860 hasta la actualidad, con proyección futura.
+## Repo
 
-## Licencia
+https://github.com/MAXIMILIANOTARANTO/argentina-tycoon
 
-Código del proyecto: uso libre para el ecosistema del autor.
-Inspirado en mecánicas de Transport Tycoon / OpenTTD (concepto, no código del motor original).
+Proyecto vivo del ecosistema soberano. Contribuciones y forks bienvenidos.
+
+---
+
+*El país se construye sobre rieles.*
