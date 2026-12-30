@@ -1,0 +1,11 @@
+{
+  "name": "Argentina Tycoon",
+  "short_name": "ArgTycoon",
+  "description": "Simulación de transporte e industria argentina desde 1860.",
+  "lang": "es-AR",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0c1a24",
+  "theme_color": "#0c1a24",
+  "icons": []
+}
